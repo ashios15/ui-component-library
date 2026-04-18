@@ -1,11 +1,11 @@
-# @ashishjoshi/ui-component-library
+# @ashios15/ui-component-library
 
-[![CI](https://github.com/ashishjoshi/ui-component-library/actions/workflows/ci.yml/badge.svg)](https://github.com/ashishjoshi/ui-component-library/actions)
+[![CI](https://github.com/ashios15/ui-component-library/actions/workflows/ci.yml/badge.svg)](https://github.com/ashios15/ui-component-library/actions)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 An **accessible, themeable React component library** built with TypeScript, Tailwind CSS, and Radix UI primitives. WCAG 2.1 AA compliant.
 
-<!-- 🔗 [Live Storybook →](https://ashishjoshi.github.io/ui-component-library) -->
+<!-- 🔗 [Live Storybook →](https://ashios15.github.io/ui-component-library) -->
 
 ## Components
 
@@ -20,11 +20,11 @@ An **accessible, themeable React component library** built with TypeScript, Tail
 ## Quick Start
 
 ```bash
-npm install @ashishjoshi/ui-component-library
+npm install @ashios15/ui-component-library
 ```
 
 ```tsx
-import { Button, Modal, Input, ToastProvider, useToast, DataTable } from '@ashishjoshi/ui-component-library';
+import { Button, Modal, Input, ToastProvider, useToast, DataTable } from '@ashios15/ui-component-library';
 
 function App() {
   return (
@@ -75,4 +75,4 @@ npm run build        # Build library
 
 ## License
 
-MIT © [Ashish Joshi](https://github.com/ashishjoshi)
+MIT © [Ashish Joshi](https://github.com/ashios15)
